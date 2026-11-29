@@ -1,5 +1,6 @@
 #input user name
-name = input("What is your name? \n -->")
+#remove whitespace and capitalize users  name
+name = input("What is your name? \n -->").strip().title()
 
 #greet user
 #print(*objects, sep=' ', end='\n', file=None, flush=False)
